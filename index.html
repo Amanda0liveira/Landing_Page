@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matheus Jesus de Oliveira | Advocacia Bancária</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #0b1821;
+      color: #d4d4d4;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* ======= CABEÇALHO ======= */
+    header {
+      background: linear-gradient(90deg, #0b2432 0%, #112f41 60%, #183544 100%);
+      color: #d4d4d4;
+      text-align: center;
+      padding: 30px 20px 40px;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      margin-bottom: 25px;
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #1ad678, #128c7e);
+      color: #fff;
+      padding: 12px 26px;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 16px rgba(26, 214, 120, 0.4);
+    }
+
+    /* ======= SEÇÃO CARROSSEL + ADVOGADO ======= */
+    .explorar {
+      background: linear-gradient(180deg, #0b1821 0%, #0d1f2c 100%);
+      padding: 20px 20px 60px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .explorar h2 {
+      color: #a9b2b7;
+      font-size: 1.4rem;
+      text-align: center;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    .carousel {
+      overflow: hidden;
+      width: 450px;
+      position: relative;
+      border-radius: 15px;
+      border: 1px solid #2a3941;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+      background-color: #13242f;
+      padding-bottom: 25px;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .carousel-item {
+      min-width: 100%;
+      box-sizing: border-box;
+      padding: 35px;
+      color: #d4d4d4;
+    }
+
+    .carousel-item h3 {
+      color: #d8b48a; /* toque marrom suave */
+      margin-bottom: 12px;
+    }
+
+    .carousel-indicators {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .carousel-indicators button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: none;
+      background-color: #555;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .carousel-indicators button.active {
+      background-color: #c69c6d;
+    }
+
+    /* ======= INFO DO ADVOGADO AO LADO ======= */
+    .info-advogado {
+      max-width: 380px;
+      color: #cfcfcf;
+      text-align: left;
+    }
+
+    .info-advogado h3 {
+      color: #d8b48a;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .info-advogado p {
+      color: #a9b2b7;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      font-size: 0.95rem;
+    }
+
+    /* ======= SERVIÇOS ======= */
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 40px 20px 80px;
+      background: linear-gradient(180deg, #0d1f2c 0%, #162c3a 100%);
+    }
+
+    .card {
+      background-color: #1b2f3d;
+      border: 1px solid #39454d;
+      border-radius: 15px;
+      width: 290px;
+      padding: 30px 25px;
+      text-align: center;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .card:hover {
+      background-color: #24465a;
+      transform: translateY(-5px);
+    }
+
+    .card svg {
+      width: 36px;
+      height: 36px;
+      color: #c69c6d;
+      margin-bottom: 12px;
+      stroke-width: 1.6;
+    }
+
+    .card h3 {
+      color: #a9b2b7;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      color: #c9c9c9;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* ======= SOBRE ======= */
+    .escritorio {
+      background: linear-gradient(180deg, #f3f3f3 0%, #e9ecef 100%);
+      color: #222;
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    .escritorio h2 {
+      color: #0E2A3B;
+      margin-bottom: 10px;
+      font-size: 2rem;
+    }
+
+    .escritorio h3 {
+      color: #1C3E52;
+      margin-bottom: 20px;
+    }
+
+    .escritorio p {
+      max-width: 750px;
+      margin: auto;
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    /* ======= RODAPÉ ======= */
+    footer {
+      background-color: #0e1f2b;
+      color: #888;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .explorar {
+        flex-direction: column;
+      }
+      .carousel, .info-advogado {
+        width: 100%;
+        max-width: 500px;
+      }
+      .info-advogado {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Atuação Especializada em Desbloqueio de Contas Bancárias</h1>
+    <p>Matheus Jesus de Oliveira OAB-SP 489.596</p>
+    <a href="https://wa.me/5599999999999" target="_blank" class="whatsapp-btn">Fale no WhatsApp</a>
+  </header>
+
+  <section class="explorar">
+    <h2>Você está passando por isso?</h2>
+
+    <div class="carousel">
+      <div class="carousel-track">
+        <div class="carousel-item">
+          <h3>Conta bloqueada pelo SISBAJUD?</h3>
+          <p>Bloqueios judiciais inesperados podem comprometer salários e movimentações essenciais. Saiba quais medidas legais podem ser avaliadas por um advogado.</p>
+        </div>
+        <div class="carousel-item">
+          <h3>Teve o salário bloqueado?</h3>
+          <p>Quando a penhora atinge verbas salariais ou aposentadoria, há garantias legais que podem ser analisadas para proteger o mínimo necessário ao sustento.</p>
+        </div>
+        <div class="carousel-item">
+          <h3>Bloqueio de conta PJ afetando seu negócio?</h3>
+          <p>Empresas também sofrem com bloqueios em excesso. Um acompanhamento jurídico pode verificar abusos e avaliar medidas cabíveis.</p>
+        </div>
+        <div class="carousel-item">
+          <h3>Não sabe o motivo do bloqueio?</h3>
+          <p>Casos em que o cliente descobre o bloqueio sem notificação prévia exigem uma investigação detalhada sobre a origem e validade do processo.</p>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <button class="active"></button>
+        <button></button>
+        <button></button>
+        <button></button>
+      </div>
+    </div>
+
+    <div class="info-advogado">
+      <h3>Matheus Jesus de Oliveira</h3>
+      <p>OAB-SP 489.596<br>
+      Advogado especialista em Direito Bancário e Empresarial.<br>
+      Atuação focada em desbloqueio de contas, execuções e negociações financeiras.</p>
+      <a href="https://wa.me/5599999999999" target="_blank" class="whatsapp-btn">Entre em Contato</a>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <i data-lucide="scale"></i>
+      <h3>Desbloqueio de Contas</h3>
+      <p>Atuação jurídica focada na liberação de contas bloqueadas judicialmente, por meio das medidas legais cabíveis para restabelecer o acesso ao patrimônio.</p>
+    </div>
+    <div class="card">
+      <i data-lucide="gavel"></i>
+      <h3>Defesa em Execuções</h3>
+      <p>Atuação especializada em casos de cobranças, penhoras e execuções bancárias, com a elaboração de defesas e estratégias jurídicas personalizadas.</p>
+    </div>
+    <div class="card">
+      <i data-lucide="file-text"></i>
+      <h3>Negociações Bancárias</h3>
+      <p>Intermediação para renegociação de dívidas e revisão de contratos, representando os interesses do cliente na busca por um acordo com a instituição financeira.</p>
+    </div>
+  </section>
+
+  <section class="escritorio">
+    <h2>Sobre o Advogado</h2>
+    <h3>Matheus Jesus de Oliveira OAB-SP 489.596</h3>
+    <p>É advogado especialista em Direito Bancário, desde 2020 atuando na prática focada em disputas financeiras. <br>
+    Possui uma visão estratégica completa, adquirida ao atuar tanto na defesa de clientes (executados), quanto internamente em instituições financeiras e empresas do mercado financeiro (exequentes).<br> É pós-graduado em Direito Empresarial pela Fundação Getúlio Vargas (FGV), o que fundamenta sua atuação técnica e estratégica na defesa dos interesses de seus clientes em casos de bloqueio patrimonial.</p>
+    <a href="https://wa.me/5599999999999" target="_blank" class="whatsapp-btn">Entrar em Contato</a>
+  </section>
+
+  <footer>
+    © 2025 - Matheus Jesus de Oliveira OAB-SP 489.596 | Todos os direitos reservados
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const track = document.querySelector('.carousel-track');
+    const items = document.querySelectorAll('.carousel-item');
+    const buttons = document.querySelectorAll('.carousel-indicators button');
+    let index = 0;
+
+    function showSlide(i) {
+      track.style.transform = `translateX(-${i * 100}%)`;
+      buttons.forEach(b => b.classList.remove('active'));
+      buttons[i].classList.add('active');
+    }
+
+    buttons.forEach((btn, i) => {
+      btn.addEventListener('click', () => {
+        index = i;
+        showSlide(index);
+      });
+    });
+
+    setInterval(() => {
+      index = (index + 1) % items.length;
+      showSlide(index);
+    }, 5000);
+  </script>
+</body>
+</html>
